@@ -5,6 +5,17 @@ All notable changes to ScadaCraft. Versions of the MCP server are in brackets.
 ## Unreleased
 
 ### Changed
+- Aligned with FUXA master of 2026-12-02 (16 commits): device reconnect back-off and isolation of
+  unstable devices, OPC UA partial monitoring and dead-session cleanup, Modbus read-error
+  propagation and scale-write checks, BACnet multi-state objects, WebAPI timeouts and array tags,
+  recipe numeric types, QuestDB timezone, machine-state timelines in charts, Node-RED 4.1.18.
+- CI builds the client (a dependency update that breaks the editor now fails the PR).
+
+### Fixed
+- Client build: xgplayer back to 3.0.13 (3.0.27, from a Dependabot update, has type definitions that
+  do not compile); Dependabot leaves xgplayer on FUXA's version.
+
+### Changed
 - Aligned with FUXA 1.3.6 release (master of 2026-11-20, 71 commits): security fixes (DAQ query
   ranges, MQTT payload size, Node-RED WebSocket admin auth, TLS credentials kept out of settings,
   recipe and scheduler permissions, runSysFunction access), S7 optional pure-JS driver (nodes7) and
