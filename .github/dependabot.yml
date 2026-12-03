@@ -72,6 +72,8 @@ updates:
       # pdfmake 0.3 changes the API used by the PDF reports: update by hand
       - dependency-name: "pdfmake"
         versions: [">=0.3.0"]
+      # xgplayer 3.0.2x ships type definitions that do not compile with our TypeScript: kept on FUXA's version
+      - dependency-name: "xgplayer*"
       - dependency-name: "@angular/*"
       - dependency-name: "@angular-devkit/*"
       - dependency-name: "@angular/cli"
